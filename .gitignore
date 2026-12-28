@@ -1,0 +1,12 @@
+# File di sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporanei, cache e log
+*.log
+.cache/
+tmp/
+
+# File locali dell'editor
+.vscode/*.log

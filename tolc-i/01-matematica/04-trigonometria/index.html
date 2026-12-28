@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trigonometria — Piattaforma Didattica TOLC-I</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="mobile-header">
+    <button id="menu-toggle" class="icon-btn" type="button" aria-label="Apri menu lezioni" aria-controls="sidebar" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+    <span class="mobile-header-title">Trigonometria</span>
+  </header>
+
+  <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Navigazione moduli e lezioni">
+      <div class="sidebar-brand">
+        <a href="#summary" class="brand-link">
+          <span class="brand-section">Matematica — TOLC-I</span>
+          <span class="brand-title">Trigonometria</span>
+        </a>
+        <div class="progress-panel" aria-live="polite">
+          <div class="progress-meta">
+            <span>Avanzamento studio</span>
+            <strong id="sidebar-progress-text">0 / 14 completate</strong>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="sidebar-progress-track">
+            <div class="progress-fill" id="sidebar-progress-fill" style="width: 0%;"></div>
+          </div>
+        </div>
+        <a href="#summary" id="sidebar-summary-btn" class="sidebar-summary-link">Sommario completo</a>
+      </div>
+
+      <nav id="sidebar-nav" class="sidebar-nav" aria-label="Elenco moduli"></nav>
+    </aside>
+
+    <div class="workspace-main">
+      <div id="breadcrumb" class="breadcrumb-bar" aria-label="Percorso di navigazione"></div>
+      <main id="app-view" class="app-view"></main>
+    </div>
+  </div>
+
+  <!-- KaTeX (rendering formule matematiche $$...$$ e $...$) -->
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <!-- Inizializzazione registro globale lezioni (compatibile file://) -->
+  <script>window.TOLC_LESSONS = window.TOLC_LESSONS || {};</script>
+  <script src="js/syllabus.js"></script>
+
+  <!-- Lezioni caricate per modulo -->
+  <!-- Modulo 1 -->
+  <script src="js/lessons/m1-01.js"></script>
+  <script src="js/lessons/m1-02.js"></script>
+  <script src="js/lessons/m1-03.js"></script>
+  <script src="js/lessons/m1-04.js"></script>
+  <!-- Modulo 2 -->
+  <script src="js/lessons/m2-01.js"></script>
+  <script src="js/lessons/m2-02.js"></script>
+  <script src="js/lessons/m2-03.js"></script>
+  <script src="js/lessons/m2-04.js"></script>
+  <!-- Modulo 3 -->
+  <script src="js/lessons/m3-01.js"></script>
+  <script src="js/lessons/m3-02.js"></script>
+  <script src="js/lessons/m3-03.js"></script>
+  <!-- Modulo 4 -->
+  <script src="js/lessons/m4-01.js"></script>
+  <script src="js/lessons/m4-02.js"></script>
+  <!-- Modulo 5 -->
+  <script src="js/lessons/m5-01.js"></script>
+
+  <!-- Motore applicativo -->
+  <script src="js/app.js"></script>
+</body>
+</html>
